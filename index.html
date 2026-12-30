@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Explore digital products and projects built by Habil Haji Majid.">
+  <title>Habil Projects | Habil Haji Majid</title>
+  <style>
+    :root {
+      --green: #07883f;
+      --green-dark: #056b32;
+      --ink: #101820;
+      --muted: #68717d;
+      --line: #e5e9ed;
+      --surface: #ffffff;
+      --footer: #071b18;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--surface);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      width: min(1120px, calc(100% - 48px));
+      margin: 0 auto;
+    }
+
+    header {
+      height: 76px;
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      align-items: center;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      color: var(--ink);
+      text-decoration: none;
+      font-size: clamp(20px, 3vw, 29px);
+      font-weight: 850;
+      letter-spacing: -1.2px;
+    }
+    .brand span { color: var(--green); }
+
+    .nav-link {
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 650;
+      padding: 27px 2px 24px;
+      border-bottom: 3px solid var(--green);
+    }
+
+    .hero {
+      text-align: center;
+      padding: 82px 0 68px;
+    }
+
+    .hero h1 {
+      margin: 0;
+      font-size: clamp(42px, 7vw, 76px);
+      line-height: 1.02;
+      letter-spacing: -4px;
+      font-weight: 850;
+    }
+    .hero h1 span { color: var(--green); }
+
+    .hero p {
+      margin: 20px auto 0;
+      max-width: 700px;
+      color: var(--muted);
+      font-size: clamp(15px, 2vw, 19px);
+      line-height: 1.6;
+    }
+
+    .section-heading {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      margin-bottom: 22px;
+    }
+    .section-heading h2 {
+      margin: 0;
+      white-space: nowrap;
+      font-size: 23px;
+      letter-spacing: -0.8px;
+    }
+    .section-heading::after {
+      content: "";
+      height: 2px;
+      background: var(--green);
+      flex: 1;
+    }
+
+    .project-list {
+      display: grid;
+      gap: 12px;
+    }
+
+    .project {
+      min-height: 82px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 16px 20px 16px 24px;
+      border: 1px solid #dfe4e9;
+      border-radius: 12px;
+      color: inherit;
+      text-decoration: none;
+      transition: border-color .2s ease, transform .2s ease, box-shadow .2s ease;
+    }
+    .project:hover {
+      border-color: var(--green);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(16, 24, 32, .06);
+    }
+    .project h3 {
+      margin: 0 0 5px;
+      font-size: 19px;
+      letter-spacing: -.45px;
+    }
+    .project p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.4;
+    }
+
+    .visit {
+      flex: 0 0 auto;
+      min-width: 112px;
+      padding: 12px 17px;
+      border-radius: 10px;
+      background: var(--green);
+      color: #fff;
+      text-align: center;
+      font-size: 14px;
+      font-weight: 700;
+      transition: background .2s ease;
+    }
+    .project:hover .visit { background: var(--green-dark); }
+
+    footer {
+      margin-top: 70px;
+      padding: 25px 20px;
+      border-top: 2px solid var(--green);
+      background: var(--footer);
+      color: #fff;
+      text-align: center;
+    }
+    footer p { margin: 4px 0; font-size: 14px; }
+    footer .copyright { font-weight: 700; }
+    footer .location { color: #c3d0cb; }
+
+    @media (max-width: 600px) {
+      .container { width: min(100% - 32px, 1120px); }
+      header { height: 66px; }
+      .nav-link { padding: 23px 0 20px; font-size: 13px; }
+      .hero { padding: 65px 0 52px; }
+      .hero h1 { letter-spacing: -2.5px; }
+      .section-heading { gap: 14px; }
+      .section-heading h2 { font-size: 19px; }
+      .project { min-height: 76px; padding: 14px; gap: 12px; }
+      .project h3 { font-size: 16px; }
+      .project p { font-size: 12px; }
+      .visit { min-width: 82px; padding: 10px 11px; font-size: 12px; }
+      footer { margin-top: 55px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <a class="brand" href="#" aria-label="Habil Projects home">HABIL <span>PROJECTS</span></a>
+      <a class="nav-link" href="#projects">My Projects</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Building Digital<br><span>Experiences.</span></h1>
+      <p>A collection of digital products and projects built by Habil Haji Majid.</p>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <h2 id="projects-title">Selected Projects</h2>
+      </div>
+
+      <div class="project-list">
+        <a class="project" href="https://vibraapp.ai.studio" target="_blank" rel="noopener noreferrer">
+          <div><h3>Vibra</h3><p>Communication &amp; Social Platform</p></div>
+          <span class="visit">Visit &rarr;</span>
+        </a>
+
+        <a class="project" href="https://habilheadquarters.gt.tc" target="_blank" rel="noopener noreferrer">
+          <div><h3>Habil Headquarters</h3><p>Personal Digital Headquarters</p></div>
+          <span class="visit">Visit &rarr;</span>
+        </a>
+
+        <a class="project" href="https://habilevent.gt.tc" target="_blank" rel="noopener noreferrer">
+          <div><h3>Habil Event</h3><p>Event Management Platform</p></div>
+          <span class="visit">Visit &rarr;</span>
+        </a>
+
+        <a class="project" href="https://habilpay.gt.tc" target="_blank" rel="noopener noreferrer">
+          <div><h3>Habil Pay</h3><p>Payment Management System</p></div>
+          <span class="visit">Visit &rarr;</span>
+        </a>
+
+        <a class="project" href="https://habilheadquarters.gt.tc/habil-one.php" target="_blank" rel="noopener noreferrer">
+          <div><h3>Habil One</h3><p>Digital Project</p></div>
+          <span class="visit">Visit &rarr;</span>
+        </a>
+
+        <a class="project" href="https://vibraapp.ai.studio/ai" target="_blank" rel="noopener noreferrer">
+          <div><h3>Vibra AI</h3><p>AI-powered Assistant</p></div>
+          <span class="visit">Visit &rarr;</span>
+        </a>
+
+        <a class="project" href="https://vibraapp.ai.studio/developer" target="_blank" rel="noopener noreferrer">
+          <div><h3>Vibra for Developers</h3><p>Developer Platform</p></div>
+          <span class="visit">Visit &rarr;</span>
+        </a>
+
+        <a class="project" href="https://vibraapp.ai.studio/developer-history" target="_blank" rel="noopener noreferrer">
+          <div><h3>Developer History</h3><p>Vibra Development History</p></div>
+          <span class="visit">Visit &rarr;</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p class="copyright">&copy; 2026 Habil Haji Majid. All Rights Reserved.</p>
+    <p class="location">Student Developer | Zanzibar, Tanzania.</p>
+  </footer>
+</body>
+</html>
